@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nebula Chat</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <aside class="sidebar">
+        <a class="brand" href="/" aria-label="Nebula Chat home"><span class="brand-mark">&#10022;</span> Nebula</a>
+        <button id="new-chat" class="new-chat"><span>+</span> New conversation</button>
+        <div class="conversations-heading">RECENT CONVERSATIONS</div>
+        <nav id="conversation-list" class="conversation-list" aria-label="Saved conversations"></nav>
+        <div class="sidebar-note">Powered by OpenRouter<br /><span>Model: openrouter/free</span></div>
+      </aside>
+      <section class="chat-panel">
+        <header><div><p class="eyebrow">YOUR AI ASSISTANT</p><h1 id="conversation-title">New conversation</h1></div><div class="header-actions"><button id="share-chat" class="icon-button" type="button" title="Share conversation" aria-label="Share conversation">Share</button><button id="delete-chat" class="icon-button danger" type="button" title="Delete conversation" aria-label="Delete conversation">Delete</button><span class="status"><i></i> Ready</span></div></header>
+        <div id="messages" class="messages" aria-live="polite">
+          <article class="welcome">
+            <div class="orb">&#10022;</div>
+            <h2>How can I help today?</h2>
+            <p>Ask a question, brainstorm an idea, or get help with your next task.</p>
+            <div class="prompts">
+              <button data-prompt="Help me plan my week">Plan my week <span>&rarr;</span></button>
+              <button data-prompt="Explain a difficult topic simply">Explain a topic <span>&rarr;</span></button>
+              <button data-prompt="Give me ideas for a creative project">Creative ideas <span>&rarr;</span></button>
+            </div>
+          </article>
+        </div>
+        <form id="chat-form" class="composer">
+          <label class="sr-only" for="message">Message</label>
+          <textarea id="message" rows="1" placeholder="Message Nebula..." autocomplete="off"></textarea>
+          <button id="send" type="submit" aria-label="Send message"><span>&uarr;</span></button>
+          <p>AI can make mistakes. Check important information.</p>
+        </form>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>

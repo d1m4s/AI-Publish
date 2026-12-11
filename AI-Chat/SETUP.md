@@ -1,0 +1,1 @@
+use API key from openrouter in .env folder and use model "openrouter/free"
