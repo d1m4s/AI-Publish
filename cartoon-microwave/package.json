@@ -1,0 +1,15 @@
+{
+  "name": "cartoon-microwave",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "vo": "node scripts/generate_vo.mjs",
+    "timeline": "node scripts/process_vo.mjs"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "puppeteer-core": "^26.1.0",
+    "three": "^0.187.0"
+  }
+}
